@@ -1,2 +1,2 @@
 # Tap Stake
-Betting platform on Etherium and better oracle. 
+Decentralized Reputation for Prediction Markets 
